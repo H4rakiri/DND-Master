@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500">
+  <defs>
+    <linearGradient id="stone" x2="0" y2="1"><stop stop-color="#e4d7b8"/><stop offset="1" stop-color="#cbb991"/></linearGradient>
+    <style>
+      .head{font:700 29px Georgia,serif;fill:#282924}.sub{font:17px Georgia,serif;fill:#575346}.num{font:700 20px Georgia,serif;fill:#3a382f}.mark{font:700 30px Georgia,serif;fill:#34332c}.tick{stroke:#655e4c;stroke-width:3}.north{stroke:#3b4e50;stroke-width:4;fill:none}.star{fill:#9d5838;stroke:#663a2c;stroke-width:2}.grid{stroke:#a89c7e;stroke-width:1;opacity:.5}.panel{fill:url(#stone);stroke:#665c49;stroke-width:4}
+    </style>
+  </defs>
+  <rect width="1200" height="500" fill="#eee5d0"/>
+  <text x="40" y="48" class="head">Три наблюдения одного неба</text>
+  <text x="40" y="77" class="sub">Отметьте, что остаётся постоянным, а что смещается относительно него.</text>
+  <g transform="translate(40 105)">
+    <rect width="345" height="350" rx="18" class="panel"/>
+    <text x="24" y="44" class="num">I</text>
+    <circle cx="172" cy="203" r="105" fill="none" class="grid"/>
+    <circle cx="172" cy="203" r="72" fill="none" class="grid"/>
+    <path d="M172 82 V312 M57 203 H287" class="grid"/>
+    <path d="M172 112 V290 M83 201 H260" class="tick"/>
+    <path d="M172 125 L162 149 L172 142 L182 149 Z" fill="#3b4e50"/>
+    <text x="166" y="103" class="mark">С</text>
+    <circle cx="172" cy="184" r="12" class="star"/>
+    <circle cx="263" cy="46" r="3" fill="#7d725b"/><text x="277" y="53" class="num">I</text>
+  </g>
+  <g transform="translate(427 105)">
+    <rect width="345" height="350" rx="18" class="panel"/>
+    <text x="24" y="44" class="num">II</text>
+    <circle cx="172" cy="203" r="105" fill="none" class="grid"/>
+    <circle cx="172" cy="203" r="72" fill="none" class="grid"/>
+    <path d="M172 82 V312 M57 203 H287" class="grid"/>
+    <path d="M172 112 V290 M83 201 H260" class="tick"/>
+    <path d="M172 125 L162 149 L172 142 L182 149 Z" fill="#3b4e50"/>
+    <text x="166" y="103" class="mark">С</text>
+    <circle cx="211" cy="184" r="12" class="star"/>
+    <circle cx="263" cy="46" r="3" fill="#7d725b"/><circle cx="275" cy="46" r="3" fill="#7d725b"/><text x="289" y="53" class="num">II</text>
+  </g>
+  <g transform="translate(814 105)">
+    <rect width="345" height="350" rx="18" class="panel"/>
+    <text x="24" y="44" class="num">III</text>
+    <circle cx="172" cy="203" r="105" fill="none" class="grid"/>
+    <circle cx="172" cy="203" r="72" fill="none" class="grid"/>
+    <path d="M172 82 V312 M57 203 H287" class="grid"/>
+    <path d="M172 112 V290 M83 201 H260" class="tick"/>
+    <path d="M172 125 L162 149 L172 142 L182 149 Z" fill="#3b4e50"/>
+    <text x="166" y="103" class="mark">С</text>
+    <circle cx="250" cy="184" r="12" class="star"/>
+    <circle cx="263" cy="46" r="3" fill="#7d725b"/><circle cx="275" cy="46" r="3" fill="#7d725b"/><circle cx="287" cy="46" r="3" fill="#7d725b"/>
+  </g>
+</svg>
