@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1"><stop stop-color="#f1e7cf"/><stop offset="1" stop-color="#d9c8a4"/></linearGradient>
+    <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#668a91"/><stop offset="1" stop-color="#365c68"/></linearGradient>
+    <pattern id="waves" width="42" height="24" patternUnits="userSpaceOnUse"><path d="M0 12 Q10 5 21 12 T42 12" fill="none" stroke="#b6c8bc" stroke-opacity=".35" stroke-width="2"/></pattern>
+    <style>
+      .title{font:700 28px Georgia,serif;fill:#282b28}.sub{font:16px Georgia,serif;fill:#5a574c}.label{font:700 16px Georgia,serif;fill:#282b28}.small{font:14px Georgia,serif;fill:#343932}.tiny{font:12px Georgia,serif;fill:#343932}.line{fill:none;stroke:#353a34;stroke-width:3}.path{fill:none;stroke:#8b6749;stroke-width:5;stroke-dasharray:10 8}.route{fill:none;stroke:#9b4e37;stroke-width:4;stroke-dasharray:8 7}.room{fill:#e8dcc0;stroke:#433e34;stroke-width:3}.secret{fill:#d7c49c;stroke:#776449;stroke-width:2}.num{font:700 18px Georgia,serif;fill:#fff;text-anchor:middle;dominant-baseline:middle}
+    </style>
+  </defs>
+  <rect width="1400" height="900" fill="url(#paper)"/>
+  <text x="45" y="48" class="title">Лазурная Заводь — первая сессия</text>
+  <text x="45" y="74" class="sub">Схема ведущему; расположение условное, не в масштабе</text>
+  <line x1="700" y1="105" x2="700" y2="850" stroke="#9a8b6b" stroke-width="2"/>
+
+  <!-- Coastal site -->
+  <text x="45" y="125" class="label">A. Бухта и разлом</text>
+  <path d="M35 155 H665 V815 H35 Z" fill="url(#sea)"/>
+  <path d="M35 155 H665 V245 Q600 260 590 316 Q566 390 616 435 Q640 484 587 545 Q540 604 612 671 Q643 720 583 815 H35 Z" fill="url(#paper)" stroke="#635d4b" stroke-width="4"/>
+  <path d="M35 155 H665 V815 H35 Z" fill="url(#waves)"/>
+  <text x="80" y="210" class="label" fill="#fff">Море Мечей</text>
+  <text x="80" y="237" class="small" fill="#fff">открытая вода</text>
+  <path d="M158 333 C235 355 295 397 380 450" class="path"/>
+  <path d="M390 448 C432 459 459 465 506 473" class="route"/>
+  <path d="M390 448 C442 512 467 566 515 600" class="route"/>
+  <rect x="77" y="300" width="142" height="88" rx="8" fill="#b9aa89" stroke="#484238" stroke-width="3"/>
+  <path d="M77 331 H219 M122 300 V388 M173 300 V388" stroke="#776f5c" stroke-width="2"/>
+  <text x="91" y="420" class="label">Деревня</text>
+  <text x="91" y="442" class="small">«Солёный дом» — трактир</text>
+  <rect x="253" y="273" width="88" height="68" rx="5" fill="#9d8863" stroke="#4b4438" stroke-width="3"/>
+  <path d="M269 273 V252 H325 V273" class="line"/>
+  <text x="236" y="367" class="small">Сигнальная башня</text>
+  <rect x="249" y="493" width="114" height="66" rx="6" fill="#d5bc8e" stroke="#4b4438" stroke-width="3"/>
+  <text x="245" y="584" class="small">Полевой лагерь</text>
+  <path d="M280 505 L337 547 M337 505 L280 547" stroke="#825b42" stroke-width="3"/>
+  <circle cx="390" cy="448" r="32" fill="#a74338" stroke="#f0d7b3" stroke-width="5"/>
+  <path d="M370 440 Q389 425 407 443 T425 451 M379 463 Q394 448 410 463" fill="none" stroke="#fff0cc" stroke-width="4"/>
+  <text x="353" y="405" class="label">Разлом</text>
+  <path d="M385 479 L402 538 L424 567" fill="none" stroke="#473f34" stroke-width="5"/>
+  <rect x="414" y="544" width="177" height="94" rx="9" fill="#958b71" stroke="#3f3c34" stroke-width="4"/>
+  <path d="M436 544 V512 H568 V544" fill="none" stroke="#3f3c34" stroke-width="5"/>
+  <text x="429" y="672" class="label">Каменный уступ</text>
+  <text x="429" y="694" class="small">вход в станцию</text>
+  <circle cx="530" cy="451" r="17" fill="#eee1b9" stroke="#393c35" stroke-width="3"/>
+  <text x="551" y="456" class="small">Галерея</text>
+  <circle cx="538" cy="600" r="17" fill="#91b0ad" stroke="#393c35" stroke-width="3"/>
+  <text x="559" y="605" class="small">Сервисный ход</text>
+  <path d="M615 198 V260 M615 198 L598 224 M615 198 L632 224" stroke="#292f2d" stroke-width="4"/>
+  <text x="601" y="184" class="label">С</text>
+  <text x="57" y="766" class="tiny" fill="#fff">Красный пунктир — пути к одному месту внутри станции.</text>
+  <text x="57" y="786" class="tiny" fill="#fff">Герои выбирают один вход; оба ведут к залу наблюдений.</text>
+
+  <!-- Station plan -->
+  <text x="735" y="125" class="label">B. Исследовательская станция</text>
+  <text x="735" y="151" class="small">Условный план: один уровень, внутренние стены частично разрушены</text>
+  <rect x="758" y="190" width="590" height="570" rx="30" fill="#cfc3a7" stroke="#433e34" stroke-width="5"/>
+  <rect x="952" y="216" width="205" height="92" class="room"/>
+  <text x="967" y="249" class="label">1. Вестибюль</text><text x="967" y="274" class="small">разломный вход</text>
+  <rect x="804" y="360" width="238" height="145" class="room"/>
+  <text x="819" y="392" class="label">2A. Обвальная</text><text x="819" y="417" class="small">галерея</text><text x="819" y="469" class="tiny">таблица звёзд</text>
+  <rect x="1070" y="360" width="232" height="145" class="room"/>
+  <text x="1085" y="392" class="label">2B. Шлюз</text><text x="1085" y="417" class="small">сервисный ход</text><text x="1085" y="469" class="tiny">компасная запись</text>
+  <rect x="933" y="545" width="258" height="126" class="room"/>
+  <text x="951" y="579" class="label">3. Зал горизонтов</text><text x="951" y="605" class="small">три кольца и роза севера</text>
+  <rect x="958" y="710" width="208" height="66" class="secret"/>
+  <text x="974" y="738" class="label">4. Калибровщик</text><text x="974" y="758" class="tiny">можно обойти или отключить</text>
+  <rect x="941" y="805" width="243" height="68" class="room"/>
+  <text x="957" y="834" class="label">5. Диагностический зал</text><text x="957" y="856" class="tiny">объёмная карта и три улики</text>
+  <path d="M1055 308 V342 M1042 342 H1185 V360 M1042 430 H1068 M1042 430 L1030 545 M1186 505 L1180 544 M1060 671 V708 M1060 776 V803" class="line"/>
+  <circle cx="1054" cy="330" r="15" fill="#725841"/><text x="1054" y="330" class="num">1</text>
+  <circle cx="826" cy="343" r="15" fill="#725841"/><text x="826" y="343" class="num">2</text>
+  <circle cx="1280" cy="343" r="15" fill="#725841"/><text x="1280" y="343" class="num">2</text>
+  <circle cx="907" cy="532" r="15" fill="#725841"/><text x="907" y="532" class="num">3</text>
+  <circle cx="1198" cy="697" r="15" fill="#725841"/><text x="1198" y="697" class="num">4</text>
+  <circle cx="1200" cy="820" r="15" fill="#725841"/><text x="1200" y="820" class="num">5</text>
+  <text x="770" y="790" class="tiny">Схема не задаёт точных размеров. Любую преграду можно обойти другим разумным способом.</text>
+</svg>
