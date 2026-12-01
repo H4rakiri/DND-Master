@@ -15,5 +15,6 @@
     "bases-cards-bg",
     "dnd-homebrewery"
   ],
-  "accentColor": ""
+  "accentColor": "",
+  "showRibbon": true
 }
